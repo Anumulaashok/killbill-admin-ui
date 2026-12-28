@@ -7,5 +7,11 @@
             <p class="text-tertiary mt-2 text-center fs-6 fw-normal">Welcome back! Please enter your details.</p>
         </div>
         <%= render 'form' %>
+        <% unless Kaui.disable_sign_up_link %>
+            <p class="text-center text-tertiary fs-7 fw-normal mt-4 mb-0">
+                <%= t("devise.sessions.new.no_account") %>
+                <%= link_to t("devise.sessions.new.sign_up"), kaui_engine.new_user_registration_path, class: "text-primary text-decoration-none fw-medium" %>
+            </p>
+        <% end %>
     </div>
 </div>

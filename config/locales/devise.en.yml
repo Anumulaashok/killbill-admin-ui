@@ -13,7 +13,7 @@ en:
       invalid_token: "Invalid authentication token."
       locked: "Your account is locked."
       not_found_in_database: "Invalid username or password."
-      killbill_not_available: "Kill Bill is unavailable"
+      killbill_not_available: "Prodapt is unavailable"
       timeout: "Your session expired, please sign in again to continue."
       unauthenticated: "You need to sign in before continuing."
       unconfirmed: "You have to confirm your account before continuing."
@@ -41,6 +41,15 @@ en:
       signed_up_but_unconfirmed: "A message with a confirmation link has been sent to your email address. Please open the link to activate your account."
       update_needs_confirmation: "You updated your account successfully, but we need to verify your new email address. Please check your email and click on the confirm link to finalize confirming your new email address."
       updated: "You updated your account successfully."
+      new:
+        title: "Create an account"
+        subtitle: "Enter your details to get started."
+        username: "Username"
+        password: "Password"
+        enter_username: "Choose a username"
+        sign_up: "Sign up"
+        have_account: "Already have an account?"
+        log_in: "Log in"
     sessions:
       signed_in: "Signed in successfully."
       signed_out: "Signed out successfully."
@@ -49,6 +58,8 @@ en:
         password: "Password"
         enter_username: "Enter your username"
         sign_in: "Sign in"
+        no_account: "Don't have an account?"
+        sign_up: "Sign up"
     unlocks:
       send_instructions: "You will receive an email with instructions about how to unlock your account in a few minutes."
       send_paranoid_instructions: "If your account exists, you will receive an email with instructions about how to unlock it in a few minutes."
