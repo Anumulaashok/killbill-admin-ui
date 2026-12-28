@@ -124,5 +124,9 @@ KAUI has been enriched with new models and new screens to manage the multi-tenan
 * The `kaui_tenants` table will list the available tenants (from KAUI point of view); note that this is redundant with the Kill Bill `tenants` table, and the reason is that the `api_secret` needs to be maintained in KAUI as well, so listing the existing tenants from Kill Bill would not work since that key is encrypted and cannot be returned. A new screen mounted on `/admin_tenants` allows to configure new tenants. The view allows to create the new tenant in Kill Bill or simply updates the local KAUI config if the tenant already exists.
 * The `kaui_allowed_users` table along with the join table `kaui_allowed_user_tenants` will list all the users in the system that can access specific tenants. The join table is required since a given user could access multiple tenants (e.g multi-tenant admin user), and at the same time many users could access the same tenant. A new screen mounted on `/admin_allowed_users` allows to configure the set of allowed users associated to specific tenants.
 
+## Pick up here
+_Written 28 December 2026. Branch states are from that day._
 
-
+- **Where it stands:** this branch points the screens at the Spring Boot backend and adds a sign-up page and a show-password button. `LOCAL_SETUP.md` explains how to run both together; its logins are test values for a local machine only.
+- **Next:** walk through sign-up, sign-in and one invoice against the local backend.
+- **Related:** `killbill-springboot` (backend) and `prodapt-billing-managment-ui` (newer screens).
